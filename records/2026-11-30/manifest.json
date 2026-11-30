@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-11-30 Asia/Shanghai",
+  "source": "User-reported server outputs; no direct server access",
+  "files": {
+    "reranker_8b_lora_train_selected_fields_reported.json": {
+      "sha256": "2e5e538d675c9c5effc035d0dea7d632f3780a3ded1088b2e14784675ba04539",
+      "source": "Selected fields transcribed from user-pasted training summary; not a complete server file or direct server read"
+    },
+    "reranker_8b_lora_vs_base8b_reported.json": {
+      "sha256": "7723f16f3eccec6b9d20b1692f8df3d7ff3c45d019283374f7092f82aab5c519",
+      "source": "Extracted JSON payload from user-pasted terminal output"
+    },
+    "reranker_8b_lora_vs_trained2b_reported.json": {
+      "sha256": "a1f01d7cf92619ecac5e91a3e791c60fd11789b79dbd6cb909b851d1ad7bcd68",
+      "source": "Extracted JSON payload from user-pasted terminal output"
+    }
+  }
+}

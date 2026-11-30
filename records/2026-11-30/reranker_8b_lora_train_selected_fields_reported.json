@@ -1,0 +1,35 @@
+{
+  "source": "Selected fields transcribed from user-pasted training summary; not a complete server file or direct server read",
+  "output": "artifacts/train_v0/reranker_8b_lora_pilot_v2",
+  "completed_steps": 50,
+  "functional_gate": true,
+  "direction_gate": true,
+  "monitor_before": {
+    "eval_acc": 0.6857142857142857,
+    "eval_loss": 1.0046069622039795,
+    "eval_mrr": 0.794625850340136,
+    "eval_ndcg": 0.8452527872766052
+  },
+  "monitor_after": {
+    "eval_acc": 0.6761904761904762,
+    "eval_loss": 0.9470254182815552,
+    "eval_mrr": 0.794625850340136,
+    "eval_ndcg": 0.8454786826507561
+  },
+  "physical_gpus": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "gpu_activity_verified": true,
+  "memory_peak_mib_min": 31170,
+  "memory_peak_mib_max": 32808,
+  "nominal_train_query_exposures": 350,
+  "monitor_is_generalization_set": false,
+  "adapter_sha256": "557a549d78334c9b90a8af2e57fc5407c89a12d991e09a1e9498b323a9775277",
+  "plan_sha256": "f069e95601753b7a85da03ad5c149cefd6b7f735ed81da9e515bebc7387f361b"
+}

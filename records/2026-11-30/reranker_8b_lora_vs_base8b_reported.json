@@ -1,0 +1,76 @@
+{
+  "objective": "official base8B vs same-base 50-step project LoRA8B",
+  "metrics": {
+    "calibration": {
+      "top1": {
+        "baseline": 0.468,
+        "trained": 0.472,
+        "gained": 11,
+        "lost": 7,
+        "net": 4,
+        "paired_p_two_sided": 0.480682373046875
+      },
+      "top3": {
+        "baseline": 0.598,
+        "trained": 0.599,
+        "gained": 5,
+        "lost": 4,
+        "net": 1,
+        "paired_p_two_sided": 1.0
+      },
+      "count": 1000,
+      "candidate_recall": 0.698,
+      "baseline_accuracy_given_candidate_hit": 0.670487106017192,
+      "challenger_accuracy_given_candidate_hit": 0.6762177650429799
+    },
+    "test": {
+      "top1": {
+        "baseline": 0.488,
+        "trained": 0.492,
+        "gained": 5,
+        "lost": 1,
+        "net": 4,
+        "paired_p_two_sided": 0.21875
+      },
+      "top3": {
+        "baseline": 0.625,
+        "trained": 0.625,
+        "gained": 3,
+        "lost": 3,
+        "net": 0,
+        "paired_p_two_sided": 1.0
+      },
+      "count": 1000,
+      "candidate_recall": 0.714,
+      "baseline_accuracy_given_candidate_hit": 0.6834733893557423,
+      "challenger_accuracy_given_candidate_hit": 0.6890756302521008
+    },
+    "all_2000": {
+      "top1": {
+        "baseline": 0.478,
+        "trained": 0.482,
+        "gained": 16,
+        "lost": 8,
+        "net": 8,
+        "paired_p_two_sided": 0.15158963203430176
+      },
+      "top3": {
+        "baseline": 0.6115,
+        "trained": 0.612,
+        "gained": 8,
+        "lost": 7,
+        "net": 1,
+        "paired_p_two_sided": 1.0
+      },
+      "count": 2000,
+      "candidate_recall": 0.706,
+      "baseline_accuracy_given_candidate_hit": 0.6770538243626062,
+      "challenger_accuracy_given_candidate_hit": 0.6827195467422096
+    }
+  },
+  "comparison_vs_trained2b": "/code/ecommerce-retrieval/artifacts/train_v0/reranker_8b_lora_pilot_v2/eval/comparison.json",
+  "development_set_reused": true,
+  "automatic_promotion": false,
+  "independent_confirmation_required": true,
+  "official_test_used": false
+}

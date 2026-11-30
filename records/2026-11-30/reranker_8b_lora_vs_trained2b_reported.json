@@ -1,0 +1,92 @@
+{
+  "objective": "50-step domain LoRA 8B vs completed fine-tuned 2B on fixed candidates",
+  "metrics": {
+    "calibration": {
+      "top1": {
+        "baseline": 0.492,
+        "trained": 0.472,
+        "gained": 37,
+        "lost": 57,
+        "net": -20,
+        "paired_p_two_sided": 0.04945006525317994
+      },
+      "top3": {
+        "baseline": 0.612,
+        "trained": 0.599,
+        "gained": 25,
+        "lost": 38,
+        "net": -13,
+        "paired_p_two_sided": 0.1299179230225525
+      },
+      "count": 1000,
+      "candidate_recall": 0.698,
+      "baseline_accuracy_given_candidate_hit": 0.7048710601719198,
+      "challenger_accuracy_given_candidate_hit": 0.6762177650429799
+    },
+    "test": {
+      "top1": {
+        "baseline": 0.498,
+        "trained": 0.492,
+        "gained": 42,
+        "lost": 48,
+        "net": -6,
+        "paired_p_two_sided": 0.5984117182335187
+      },
+      "top3": {
+        "baseline": 0.616,
+        "trained": 0.625,
+        "gained": 42,
+        "lost": 33,
+        "net": 9,
+        "paired_p_two_sided": 0.3556992390814875
+      },
+      "count": 1000,
+      "candidate_recall": 0.714,
+      "baseline_accuracy_given_candidate_hit": 0.6974789915966386,
+      "challenger_accuracy_given_candidate_hit": 0.6890756302521008
+    },
+    "all_2000": {
+      "top1": {
+        "baseline": 0.495,
+        "trained": 0.482,
+        "gained": 79,
+        "lost": 105,
+        "net": -26,
+        "paired_p_two_sided": 0.065032630425166
+      },
+      "top3": {
+        "baseline": 0.614,
+        "trained": 0.612,
+        "gained": 67,
+        "lost": 71,
+        "net": -4,
+        "paired_p_two_sided": 0.7985445343004947
+      },
+      "count": 2000,
+      "candidate_recall": 0.706,
+      "baseline_accuracy_given_candidate_hit": 0.7011331444759207,
+      "challenger_accuracy_given_candidate_hit": 0.6827195467422096
+    }
+  },
+  "engineering": {
+    "trained2b": {
+      "mean_seconds_per_query": 2.0473977306718005,
+      "peak_memory_gib": 4.651547431945801
+    },
+    "base8b": {
+      "mean_seconds_per_query": 2.616212325575296,
+      "peak_memory_gib": 16.41355276107788
+    }
+  },
+  "confounding": "2B and 8B domain training exposure differs; clean adaptation comparison is base8B vs LoRA8B",
+  "plan_sha256": "13bdfec96ae2fbb7833b3af01545d7a0d7962d6676936527cde3d6c70f6a5650",
+  "prediction_sha256": {
+    "trained2b": "f5dc0de3e6e0ded84b51b23b199d71cf6615625111888e659204d51097f4fc0d",
+    "base8b": "f317860ac636803c99ae0041e741ae2e4ef21130d61dbfbdc4aa0fabac72b0c8"
+  },
+  "development_set_reused": true,
+  "independent_confirmation_required": true,
+  "automatic_promotion": false,
+  "official_test_used": false,
+  "interpretation": "Conditional reranker diagnostic on unchanged candidate coverage; no new recall or dynamic-route fitting."
+}
