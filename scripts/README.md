@@ -1,5 +1,7 @@
 # 已验证脚本
 
+2026-12-01：新增[固定2B候选覆盖对照入口](CANDIDATE_COVERAGE.md)，CPU冻结、两组100条工程Pilot、1–8卡固定2k、漂移与归因报告。本地测试通过，真实GPU结果待服务器运行。
+
 2026-11-30最新：[8B LoRA Pilot](RERANKER_8B_LORA_PILOT.md)已由服务器完成，未胜过现有2B，不晋升。下一步[候选覆盖对照方案](../优化方案.md)已记录，代码和GPU实验尚未执行。以下为各日期的历史入口状态。
 
 2026-11-25：[8B领域排序训练Pilot](RERANKER_8B_LORA_PILOT.md)，复用已审计数据，400 train/100 monitor，5步功能检查后50步多卡LoRA，固定checkpoint导出与三模型同候选评测。
